@@ -1,0 +1,310 @@
+<!--DEVELOPER: Xamarys Liranzo, IS117-003, Fall 2026-->
+<!DOCTYPE html>
+<html lang="en">
+<!--I put the stle embeeded within the file 
+    since I only wanted to modify only the specific
+    tags within this file. That way I am able to 
+    overrride the styles that are in the stylesheet-->
+
+<head>
+    <meta charset="UTF-8">
+    <title>MatchedMajor</title>
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="css/main.css" rel="stylesheet">
+
+    <style>
+        .school-tag {
+            color: #FF2F00;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bold;
+        }
+
+        a {
+            text-decoration: none;
+            color: #FF2F00;
+        }
+
+
+        li {
+            list-style: none;
+        }
+
+        .majors {
+            text-align: center;
+            margin: auto;
+            padding: 0;
+            width: 100%;
+            color: #FF2F00;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .major-tag {
+            text-align: center;
+            margin: 20px auto;
+            font-family: 'Times New Roman', Times, serif;
+            color: #000529;
+            font-weight: bold;
+            font-size: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!--This is the beginning of my nav bar-->
+            <nav class="navbar navbar-expand-md
+                    justify-content-start
+                    bg-dark navbar-dark
+                    col-12">
+
+                <!-- Brand -->
+                <a class="navbar-brand" href="index.html"><img src="images/matched.png" class="logo-photo" alt="This is an image of our websites lgog: Two Ms overlapping with one white and one orange with a grad cap"></a>
+                <a class="navbar-brand" href="index.html">
+                    <h2 class="logo-title">Matched Major</h2>
+                </a>
+
+                <!-- Responsive Button for the smaller menu -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <!-- Links -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="quiz.html">QUIZ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="schools.html">SCHOOLS</a>
+                        </li>
+                        <!-- Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                CONTACT
+                            </a>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="contact.html">CONTACT</a>
+                                <a class="dropdown-item" href="majors.html">MAJORS</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!--This is the div that holds the title of the webpage-->
+            <div class="page-title">
+                <h1 class="title">Look Into Some Majors</h1>
+            </div>
+            <!--This is a horizontal line that divides the title and the sub text-->
+            <hr class="divide">
+            <!--This is the subtext of the file-->
+            <div class="sub">
+                <h3 class="subtext"><i> ● Explore Some of The Majors That Fall under Our Categories ● </i></h3>
+            </div>
+            <!--This is the tech section of the website that lists all the majors within the 
+            tech section as well as links that lead to websites that desrcibe in deep details about 
+            each major-->
+            <h1 class="major-tag">Technology</h1>
+            <ul class="majors">
+                <li><a href="https://www.coursera.org/articles/what-is-computer-science" target="_blank">Computer
+                        Science</a></li>
+                <li><a href="https://www.forbes.com/advisor/education/it-and-tech/cybersecurity-degree/Cybersecurity"
+                        target="_blank">Cyber Security</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/information-technology-degree/"
+                        target="_blank">Information Technology</a></li>
+                <li><a href="https://www.coursera.org/articles/software-engineer-degree" target="_blank">Software
+                        Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/artificial-intelligence-degree/"
+                        target="_blank">Artificial Intelligence</a></li>
+                <li><a href="https://www.coursera.org/articles/what-is-a-data-scientist" target="_blank">Data
+                        Science</a></li>
+                <li><a href="https://www.coursera.org/articles/computer-information-systems" target="_blank">Information
+                        Systems</a></li>
+                <li><a href="https://www.coursera.org/articles/computer-engineering" target="_blank">Computer
+                        Engineering</a> </li>
+                <li><a href="https://www.coursera.org/articles/game-development-degree" target="_blank">Game
+                        Development</a> </li>
+                <li><a href="https://www.coursera.org/articles/cloud-computing-degrees" target="_blank">Cloud
+                        Computing</a> </li>
+            </ul>
+            <!--This is the enginnering section of the website that lists all the majors within the 
+            tech section as well as links that lead to websites that desrcibe in deep details about 
+            each major-->
+            <h1 class="major-tag">Engineering</h1>
+            <ul class="majors">
+                <li><a href="https://www.careerexplorer.com/degrees/mechanical-engineering-degree/"
+                        target="_blank">Mechanical Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/electrical-engineering-degree/"
+                        target="_blank">Electrical Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/civil-engineering-degree/" target="_blank">Civil
+                        Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/aerospace-engineering-degree/"
+                        target="_blank">Aerospace Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/chemical-engineering-degree/"
+                        target="_blank">Chemical Engineering</a></li>
+                <li><a href="https://www.thoughtco.com/what-is-biomedical-engineering-4588395"
+                        target="_blank">Biomedical Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/industrial-engineering-degree/"
+                        target="_blank">Industrial Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/environmental-engineering-degree/"
+                        target="_blank">Environmental Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/nuclear-engineering-degree/" target="_blank">Nuclear
+                        Engineering</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/materials-science-and-engineering-degree/"
+                        target="_blank">Materials Science and Engineering</a></li>
+            </ul>
+            <!--This is the health and sciences section of the website that lists all the majors within the 
+            tech section as well as links that lead to websites that desrcibe in deep details about 
+            each major-->
+            <h1 class="major-tag">Health and Sciences</h1>
+            <ul class="majors">
+                <li><a href="https://www.careerexplorer.com/degrees/nursing-degree/" target="_blank">Nursing</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/biology-degree/" target="_blank">Biology</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/biochemistry-degree/"
+                        target="_blank">Biochemistry</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/biomedical-sciences-degree/"
+                        target="_blank">Biomedical Sciences</a> </li>
+                <li><a href="https://www.apu.apus.edu/area-of-study/nursing-and-health-sciences/resources/what-is-a-public-health-degree/"
+                        target="_blank">Public Health</a> </li>
+                <li><a href="https://research.com/advice/what-do-you-learn-in-a-neuroscience-degree-curriculum-skills-core-competencies"
+                        target="_blank">Neuroscience</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/psychology-degree/" target="_blank">Psychology</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/chemistry-degree/" target="_blank">Chemistry</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/kinesiology-degree/" target="_blank">Kinesiology</a>
+                </li>
+                <li><a href="https://www.coursera.org/articles/bachelor-of-health-science" target="_blank">Health
+                        Sciences</a></li>
+            </ul>
+            <!--This is the arts section of the website that lists all the majors within the 
+            tech section as well as links that lead to websites that desrcibe in deep details about 
+            each major-->
+            <h1 class="major-tag">Arts</h1>
+            <ul class="majors">
+                <li><a href="https://www.coursera.org/articles/graphic-design-degree" target="_blank">Graphic Design</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/fine-arts-degree/" target="_blank">Fine Arts</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/animation-degree/" target="_blank">Animation</a>
+                </li>
+                <li><a href="https://catalog.oakwood.edu/communication/bachelor-of-arts/bachelor-of-arts-in-film-and-television-production"
+                        target="_blank">Film and Television Production</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/photography-degree/" target="_blank">Photography</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/music-degree/" target="_blank">Music</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/theatre-arts-degree/" target="_blank">Theater
+                        Arts</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/fashion-design-degree/" target="_blank">Fashion
+                        Design</a> </li>
+                <li><a href="https://www.educations.com/articles-and-advice/bachelor-studies/what-is-digital-media-arts-and-why-study-it"
+                        target="_blank">Digital Media Arts</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/illustration-degree/"
+                        target="_blank">Illustration</a> </li>
+            </ul>
+            <!--This is the business section of the website that lists all the majors within the 
+            tech section as well as links that lead to websites that desrcibe in deep details about 
+            each major-->
+            <h1 class="major-tag">Business</h1>
+            <ul class="majors">
+                <li><a href="https://www.careerexplorer.com/degrees/finance-degree/" target="_blank">Finance</a> </li>
+                <li><a href="https://www.coursera.org/articles/accounting-degree" target="_blank">Accounting</a> </li>
+                <li><a href="https://www.coursera.org/articles/what-is-a-marketing-degree" target="_blank">Marketing</a>
+                </li>
+                <li><a href="https://www.coursera.org/articles/business-administration" target="_blank">Business
+                        Administration</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/economics-degree/" target="_blank">Economics</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/entrepreneurship-degree/"
+                        target="_blank">Entrepreneurship</a> </li>
+                <li><a href="https://www.coursera.org/articles/human-resource-management" target="_blank">Human Resource
+                        Management</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/international-business-degree/"
+                        target="_blank">International Business</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/supply-chain-management-degree/"
+                        target="_blank">Supply Chain Management</a> </li>
+                <li><a href="https://www.coursera.org/articles/business-analytics-degree" target="_blank">Business
+                        Analytics</a> </li>
+            </ul>
+            <!--This is the architecture section of the website that lists all the majors within the 
+            tech section as well as links that lead to websites that desrcibe in deep details about 
+            each major-->
+            <h1 class="major-tag">Architecture</h1>
+            <ul class="majors">
+                <li><a href="https://www.careerexplorer.com/degrees/architecture-degree/"
+                        target="_blank">Architecture</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/landscape-architecture-degree/"
+                        target="_blank">Landscape Architecture</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/interior-design-degree/" target="_blank">Interior
+                        Design</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/urban-planning-degree/" target="_blank">Urban
+                        Planning</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/urban-planning-degree/" target="_blank">Urban
+                        Design</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/architectural-engineering-technology-degree/"
+                        target="_blank">Architectural Engineering</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/construction-management-degree/"
+                        target="_blank">Construction Management</a> </li>
+                <li><a href="https://www.architecturecourses.org/learn/sustainable-architecture-degrees"
+                        target="_blank">Sustainable Design</a> </li>
+                <li><a href="https://www.collegefactual.com/majors/multi-interdisciplinary-studies/historic-preservation/"
+                        target="_blank">Historic Preservation</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/interior-architecture-degree/"
+                        target="_blank">Interior Architecture</a> </li>
+            </ul>
+            <!--This is the social sciences section of the website that lists all the majors within the 
+            tech section as well as links that lead to websites that desrcibe in deep details about 
+            each major-->
+            <h1 class="major-tag">Social Sciences</h1>
+            <ul class="majors">
+                <li><a href="https://www.careerexplorer.com/degrees/psychology-degree/" target="_blank">Psychology</a>
+                </li>
+                <li><a href="https://www.apu.apus.edu/area-of-study/arts-and-humanities/resources/what-is-a-sociology-degree/"
+                        target="_blank">Sociology</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/political-science-degree/" target="_blank">Political
+                        Science</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/criminal-justice-degree/" target="_blank">Criminal
+                        Justice</a></li>
+                <li><a href="https://www.careerexplorer.com/degrees/anthropology-degree/"
+                        target="_blank">Anthropology</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/international-relations-degree/"
+                        target="_blank">International Relations</a> </li>
+                <li><a href="https://www.careerexplorer.com/degrees/social-work-degree/" target="_blank">Social Work</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/criminology-degree/" target="_blank">Criminology</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/economics-degree/" target="_blank">Economics</a>
+                </li>
+                <li><a href="https://www.careerexplorer.com/degrees/geography-degree/" target="_blank">Human
+                        Geography</a> </li>
+            </ul>
+
+        </div>
+        <!--This is the beginning of the footer of my website-->
+        <footer class="footer page-footer font-small ">
+            <div class="container">
+                <div class="row">
+                    <span class="text-muted">&copy; MatchedMajor, 2026 | Terms Of Use | Privacy Statement</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- Javascript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+        </script>
+    <script src="main.js"></script>
+
+</body>
+
+</html>

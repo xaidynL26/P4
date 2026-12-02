@@ -1,0 +1,366 @@
+/*DEVELOPER: Xamarys Liranzo, IS117-003, Fall 2026*/
+/*These are the variables that will hold the colors that will be used 
+in my platform*/
+:root {
+    --primary-blue: #000529;
+    --primary-orange: #FF2F00;
+    --primary-white: #F5F5F5;
+}
+
+/*This is the footer styles hat came with bootstrap that I mdofieid to 
+fit the want of my platform*/
+.footer {
+    position: relative;
+    margin-top: auto;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--primary-orange);
+    color: white !important;
+    text-align: center;
+    padding: 25px;
+    font-size: 15px;
+}
+
+.text-muted {
+    color: #FFFFFF !important;
+}
+
+/******************************NAV**************************************/
+/*The nav bar styling for the index page*/
+.navbar {
+    background-color: var(--primary-blue) !important;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 40px;
+
+
+}
+
+.navbar-expand-md .navbar-collapse {
+    flex-basis: auto;
+    justify-content: flex-end;
+    padding-right: 40px;
+}
+
+/*This makes the font of the nav a different color*/
+.nav-link {
+    color: white !important;
+
+}
+
+/*When the user hovers over the words on the nav they turn oragne*/
+.nav-link:hover {
+    color: var(--primary-orange) !important;
+}
+
+.nav-item {
+    padding-right: 50px;
+}
+
+/*This determines the dimesnsions of the logo photo wthin the nav*/
+.logo-photo {
+    width: 100px;
+    height: 100px;
+}
+
+/*This is the styling that I used for the "Matched Major" text on the nav*/
+.logo-title {
+    color: white;
+    letter-spacing: 2px;
+    padding-left: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    /*Searched this on google because i wanted to add a nice shadown
+    to my title and it recommened these spec*/
+    text-shadow: 1px 1px 2px white, 0 0 1em var(--primary-orange);
+}
+
+/*Had to search this up because I did not know 
+why there was this empty white gap btween the nav and the
+end of the page when I scrolled. It was preety frustatinf,
+so I was recommened this fix in order to fix the look of my webpage*/
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.container-fluid {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+/****************************************/
+.page-title {
+    text-align: center;
+    padding-top: 5%;
+}
+
+/*This is the styling for the title text at the top of each page*/
+.title {
+    color: var(--primary-orange);
+    font-size: 60px;
+    font-weight: bold;
+    text-decoration: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/*This is the syling for the horizontal line that divides the text
+and the contents of the rest of the page together*/
+.divide {
+    width: 50%;
+    margin: auto;
+    border-top: 2px solid var(--primary-blue);
+}
+
+/*This is the sub text that exists under the big orange text on everypage*/
+.sub {
+    text-align: center;
+    padding-top: 1%;
+}
+
+.subtext {
+    font-size: 15px;
+}
+
+.card-container {
+    display: flex;
+    width: 90%;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    margin: auto;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    border-radius: 10px;
+}
+
+.card-container .card {
+    background-color: var(--primary-blue);
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+    font-size: 24px;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+/*This is the styling for the text that is within the conatiners 
+(QUIZ, MAJORS, and SCHOOLS)*/
+.card-title {
+    text-align: center;
+    color: white;
+    text-shadow: 1px 1px 2px white, 0 0 1em var(--primary-orange);
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+/*This is the stlying that allows for the easy and nice look
+of my containers changing when hovered over. That way it does not 
+look rigid and horrible*/
+.card-container .card {
+    transition: transform 0.3s ease;
+}
+
+/*This is the hover that allows for my containers to grow when 
+users hover over them*/
+.card-container .card:hover {
+    transform: scale(1.05);
+}
+
+/*This is the styling for the text within the info containers on the 
+index page*/
+.info {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+/*Thi is the styling that goes for the buttons that are within
+each container*/
+.info-button {
+    display: block;
+    width: auto;
+    min-width: 80px;
+    padding: 8px 16px;
+    margin: auto;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: var(--primary-orange);
+    border-radius: 10px;
+    border: none;
+    color: white;
+    white-space: nowrap;
+}
+
+/*This is the styling that allows for the button to change colors when
+the user hovers over it*/
+.info-button:hover {
+    color: var(--primary-blue);
+}
+
+.under-info {
+    border-top: 4px solid var(--primary-orange);
+}
+
+/********************************CONTACT*********************************/
+.contact-container {
+    width: 30%;
+    margin: auto;
+}
+
+/*This is te styling for the form that was given to us from bootstrap
+in order to fit the vibe of my platform*/
+.form-group {
+    label {
+        font-size: 20px;
+        font-family: 'Times New Roman', Times, serif;
+        color: var(--primary-blue);
+    }
+
+    input {
+        border-color: var(--primary-orange);
+    }
+
+    textarea {
+        border-color: var(--primary-orange);
+    }
+}
+
+/*This is the styling for the button to submit the form */
+form {
+    button {
+        background-color: var(--primary-blue) !important;
+        border: none;
+        margin: 10px;
+    }
+
+}
+
+/********************************QUIZ**********************************/
+
+/*This is the styling for the quiz poriton of my website 
+these styles will be applied to the quiz as well as the buttong
+and the next button*/
+.quiz {
+    justify-content: center;
+    margin: 12px auto;
+    text-align: center;
+    width: 40%;
+    margin-top: 0.9%;
+    padding-bottom: 1%;
+    border-radius: 20px;
+    background-color: var(--primary-white);
+
+    #question {
+        color: var(--primary-blue);
+        margin: auto;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+        margin-top: 20px;
+        gap: 15px;
+        border-radius: 20px;
+
+    }
+
+    #answer-buttons button {
+        background-color: whitesmoke;
+        box-shadow: none;
+        padding: 8px;
+        justify-content: center;
+        text-align: center;
+        cursor: pointer;
+        margin-top: 20px;
+        border-radius: 10px;
+        box-shadow: 1px 1px 2px white, 0 0 5px var(--primary-orange);
+    }
+}
+
+#answer-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+#next {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: var(--primary-blue);
+    color: white;
+    border-radius: 10px;
+}
+
+/**************************RESULTS************************************/
+
+.result {
+    text-align: center;
+    margin-top: 5%;
+    background-color: var(--primary-blue);
+    color: white;
+    width: 50%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    margin: auto;
+    margin-top: 10%;
+    border-radius: 30px;
+}
+
+#recommendedMajor {
+    color: var(--primary-orange);
+    margin-top: 5%;
+}
+
+.dropdown-menu {
+    background-color: var(--primary-blue) !important;
+    border-radius: 10px;
+}
+
+.dropdown-item {
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/*******************************SCHOOLS************************************************/
+.school-tag {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--primary-blue);
+
+}
+
+/*********************MAJORS***********************************/
+.major-tag {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: var(--primary-blue);
+    margin: 20px;
+}
+
+/*Used the class information and some outside research in order
+to figure out how to fix the responsiveness issue with my browser. 
+Was able to fix it with this stlying*/
+@media screen and (max-width: 768px) {
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+    }
+
+    .card-container .card {
+        width: 100%;
+        max-width: 400px;
+        flex: none;
+    }
+
+}

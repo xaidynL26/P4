@@ -1,0 +1,1288 @@
+<!--DEVELOPER: Xamarys Liranzo, IS117-003, Fall 2026-->
+<!DOCTYPE html>
+<html lang="en">
+
+<!--This is styling for the school cards on this page. The
+    reason I have the styling in here is to override the 
+    styling of the cards inital css. For context this is the same
+    cards that i used for the homepage. But, because i used
+    embedded stlying, I was able to manipulate the cards
+    to my liking for this page-->
+
+<head>
+    <meta charset="UTF-8">
+    <title>MatchedMajor</title>
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="css/main.css" rel="stylesheet">
+
+    <style>
+        .card-container .card {
+            background-color: #F5F5F5;
+            flex: 1;
+            min-width: 0;
+            max-width: 400px;
+            box-sizing: border-box;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 30px;
+            width: 90%;
+            margin: auto;
+            flex-wrap: wrap;
+        }
+
+        .card-title {
+            text-align: center;
+            color: #000529;
+            font-family: 'Times New Roman', Times, serif;
+            text-shadow: none;
+            font-weight: bold;
+        }
+
+        .card {
+            text-align: center;
+            height: auto;
+            padding: 25px;
+            box-sizing: border-box;
+
+            ul {
+                margin: auto;
+            }
+        }
+
+        .info {
+            color: #000529;
+        }
+
+        #last-school {
+            width: 30%;
+        }
+
+        .school-tag {
+            color: #FF2F00;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bold;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+
+        @media screen and (max-width: 768px) {
+
+            .card-container {
+                flex-direction: column;
+                align-items: center;
+                width: 90%;
+            }
+
+            .card-container .card {
+                width: 100%;
+                max-width: 400px;
+                flex: none;
+            }
+
+            #last-school {
+                width: 100%;
+            }
+
+        }
+
+
+        li {
+            list-style: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!--This is the begining of the nav bar-->
+            <nav class="navbar navbar-expand-md
+                    justify-content-start
+                    bg-dark navbar-dark
+                    col-12">
+
+                <!-- Brand -->
+                <a class="navbar-brand" href="index.html"><img src="images/matched.png" class="logo-photo" alt="This is an image of our websites lgog: Two Ms overlapping with one white and one orange with a grad cap"></a>
+                <a class="navbar-brand" href="index.html">
+                    <h2 class="logo-title">Matched Major</h2>
+                </a>
+
+                <!-- Responsive Button for the smaller menu -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <!-- Links -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="quiz.html">QUIZ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="schools.html">SCHOOLS</a>
+                        </li>
+                        <!-- Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                CONTACT
+                            </a>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="contact.html">CONTACT</a>
+                                <a class="dropdown-item" href="majors.html">MAJORS</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!--This is the title of the schools page-->
+            <div class="page-title">
+                <h1 class="title">Learn About School Options</h1>
+            </div>
+            <!--This is the horizontal line that sperates the 
+            title and the subtext-->
+            <hr class="divide">
+            <!--This is the subtext of the webpage-->
+            <div class="sub">
+                <h3 class="subtext"><i> ● Look Into The Top Ten best Schools For The Majors We Test You On ● </i></h3>
+            </div>
+
+        </div>
+        <!--This is the beginning of one of my longest pages of code.
+        The whole context of this page is that each section of major 
+        is contaained in multiple divs. it has the same logic as the 
+        homepage just repeated. All of th information on these cards was 
+        searched up and then typed up to match each major. -->
+        <!--THE BEGINNING OF THE TECHNOLOGY SECTION-->
+        <h1 class="school-tag">TECHNOLOGY</h1>
+        <div class="card-container">
+
+            <div class="card">
+                <h1 class="card-title">Massachusetts Institute of Technology</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 77 Massachusetts Avenue, Cambridge, MA 02139, United States </li>
+                    <li>Admission Rate: 4.6% </li>
+                    <li>Rank In USA: 1</li>
+                    <li>Tuition: $64,310</li>
+                </ul>
+                <button class="info-button"><a href="https://mitadmissions.org/apply/" target="_blank">MORE
+                        INFO</a></button>
+
+
+            </div>
+            <div class="card">
+                <h1 class="card-title">Stanford University</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 450 Jane Stanford Way, Stanford, CA 94305 </li>
+                    <li>Admission Rate: 3.61% </li>
+                    <li>Rank In USA: 5 </li>
+                    <li>Tuition: $67,731</li>
+                </ul>
+
+                <button class="info-button"><a href="https://www.stanford.edu/admissions-aid" target="_blank">MORE
+                        INFO</a></button>
+            </div>
+            <div class="card">
+                <h1 class="card-title">Carnegie Mellon University</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 4721 5th Ave, Pittsburgh, PA 15213 </li>
+                    <li>Admission Rate: 11% </li>
+                    <li>Rank In USA: 14</li>
+                    <li>Tuition: $65,636</li>
+                </ul>
+                <button class="info-button"><a href="https://www.cmu.edu/admission/admission" target="_blank">MORE
+                        INFO</a></button>
+
+            </div>
+            <div class="card-container">
+
+                <div class="card">
+                    <h1 class="card-title">University of California, Berkeley</h1>
+                    <hr class="under-info">
+                    <ul class="info">
+
+                        <li>Location: 370 Minor Hall, Berkeley, CA 94720 </li>
+                        <li>Admission Rate: 11 - 12 % </li>
+                        <li>Rank In USA: 7</li>
+                        <li>Tuition: $16,278 </li>
+
+                    </ul>
+                    <button class="info-button"><a href="https://www.berkeley.edu/admissions/" target="_blank">MORE
+                            INFO</a></button>
+
+
+                </div>
+                <div class="card">
+                    <h1 class="card-title">University of Illinois Urbana-Champaign</h1>
+                    <hr class="under-info">
+                    <ul class="info">
+                        <li>Location: 601 E Kirby Ave, Urbana, IL 61820-6937</li>
+                        <li>Admission Rate: 42.4%</li>
+                        <li>Rank In USA: 36</li>
+                        <li>Tuition: $41,444</li>
+                    </ul>
+
+                    <button class="info-button"><a href="https://www.admissions.illinois.edu/" target="_blank">MORE
+                            INFO</a></button>
+                </div>
+                <div class="card">
+                    <h1 class="card-title">California Institute of Technology (Caltech)</h1>
+                    <hr class="under-info">
+                    <ul class="info">
+
+                        <li>Location: 1200 E California Blvd, Pasadena, CA 91125</li>
+                        <li>Admission Rate: 2.57 - 3.92 %</li>
+                        <li>Rank In USA: 5</li>
+                        <li>Tuition: $93,225</li>
+
+                    </ul>
+                    <button class="info-button"><a href="https://www.admissions.caltech.edu/" target="_blank">MORE
+                            INFO</a></button>
+                </div>
+            </div>
+            <div class="card-container">
+
+                <div class="card">
+                    <h1 class="card-title">Georgia Institute of Technology</h1>
+                    <hr class="under-info">
+                    <ul class="info">
+
+                        <li>Location: 225 North Avenue NW, Atlanta, Georgia 30332</li>
+                        <li>Admission Rate: 14.10%</li>
+                        <li>Rank In USA: 29 </li>
+                        <li>Tuition: $34484</li>
+
+                    </ul>
+                    <button class="info-button"><a href="https://admission.gatech.edu/" target="_blank">MORE
+                            INFO</a></button>
+
+
+                </div>
+                <div class="card">
+                    <h1 class="card-title">Cornell University</h1>
+                    <hr class="under-info">
+                    <ul class="info">
+
+                        <li>Location: 124 Forest Home Dr, Ithaca, NY 14850-2719</li>
+                        <li>Admission Rate: 8.4% </li>
+                        <li>Rank In USA: 14 </li>
+                        <li>Tuition: $74,970</li>
+
+                    </ul>
+
+                    <button class="info-button"><a href="https://www.cornell.edu/admissions/" target="_blank">MORE
+                            INFO</a></button>
+                </div>
+                <div class="card">
+                    <h1 class="card-title">Princeton University</h1>
+                    <hr class="under-info">
+                    <ul class="info">
+                        <li>Location: 1 Nassau Street, Princeton, NJ 08544 </li>
+                        <li>Admission Rate: 4.6%</li>
+                        <li>Rank In USA: 2</li>
+                        <li>Tuition: $71,200</li>
+                    </ul>
+                    <button class="info-button"><a href="https://admission.princeton.edu/" target="_blank">MORE
+                            INFO</a></button>
+                </div>
+            </div>
+            <div class="card-container" id="last-school">
+
+                <div class="card">
+                    <h1 class="card-title">University of Washington</h1>
+                    <hr class="under-info">
+                    <ul class="info">
+
+                        <li>Location: 1410 NE Campus Pkwy, Seattle, WA 98195</li>
+                        <li>Admission Rate: 39.1%</li>
+                        <li>Rank In USA: 42</li>
+                        <li>Tuition: $42,209</li>
+
+                    </ul>
+                    <button class="info-button"><a href="https://www.washington.edu/admissions/" target="_blank">MORE
+                            INFO</a></button>
+
+
+                </div>
+            </div>
+
+        </div>
+        <!--THE END OF THE TECHNOLOGY SECTION-->
+        <!--THE START OF THE ENGINEERING SECTION-->
+        <h1 class="school-tag">ENGINEERING</h1>
+        <div class="card-container">
+
+            <div class="card">
+                <h1 class="card-title">Massachusetts Institute of Technology</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 77 Massachusetts Avenue, Cambridge, MA 02139, United States </li>
+                    <li>Admission Rate: 4.6% </li>
+                    <li>Rank In USA: 1</li>
+                    <li>Tuition: $64,310</li>
+                </ul>
+                <button class="info-button"><a href="https://mitadmissions.org/apply/" target="_blank">MORE
+                        INFO</a></button>
+
+
+            </div>
+            <div class="card">
+                <h1 class="card-title">Stanford University</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 450 Jane Stanford Way, Stanford, CA 94305 </li>
+                    <li>Admission Rate: 3.61% </li>
+                    <li>Rank In USA: 5 </li>
+                    <li>Tuition: $67,731</li>
+                </ul>
+
+                <button class="info-button"><a href="https://www.stanford.edu/admissions-aid" target="_blank">MORE
+                        INFO</a></button>
+            </div>
+            <div class="card">
+                <h1 class="card-title">University of California, Berkeley</h1>
+                <hr class="under-info">
+                <ul class="info">
+
+                    <li>Location: 370 Minor Hall, Berkeley, CA 94720 </li>
+                    <li>Admission Rate: 11 - 12 % </li>
+                    <li>Rank In USA: 7</li>
+                    <li>Tuition: $16,278 </li>
+
+                </ul>
+                <button class="info-button"><a href="https://www.berkeley.edu/admissions/" target="_blank">MORE
+                        INFO</a></button>
+
+            </div>
+        </div>
+        <div class="card-container">
+
+            <div class="card">
+                <h1 class="card-title">Georgia Institute of Technology</h1>
+                <hr class="under-info">
+                <ul class="info">
+
+                    <li>Location: 225 North Avenue NW, Atlanta, Georgia 30332</li>
+                    <li>Admission Rate: 14.10%</li>
+                    <li>Rank In USA: 29 </li>
+                    <li>Tuition: $34484</li>
+
+                </ul>
+                <button class="info-button"><a href="https://admission.gatech.edu/" target="_blank">MORE
+                        INFO</a></button>
+
+
+            </div>
+            <div class="card">
+                <h1 class="card-title">California Institute of Technology (Caltech)</h1>
+                <hr class="under-info">
+                <ul class="info">
+
+                    <li>Location: 1200 E California Blvd, Pasadena, CA 91125</li>
+                    <li>Admission Rate: 2.57 - 3.92 %</li>
+                    <li>Rank In USA: 5</li>
+                    <li>Tuition: $93,225</li>
+
+                </ul>
+                <button class="info-button"><a href="https://www.admissions.caltech.edu/" target="_blank">MORE
+                        INFO</a></button>
+            </div>
+            <div class="card">
+                <h1 class="card-title">University of Illinois Urbana-Champaign</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 601 E Kirby Ave, Urbana, IL 61820-6937</li>
+                    <li>Admission Rate: 42.4%</li>
+                    <li>Rank In USA: 36</li>
+                    <li>Tuition: $41,444</li>
+                </ul>
+
+                <button class="info-button"><a href="https://www.admissions.illinois.edu/" target="_blank">MORE
+                        INFO</a></button>
+            </div>
+        </div>
+        <div class="card-container">
+
+            <div class="card">
+                <h1 class="card-title">University of Michigan</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 1109 Geddes Avenue, Ann Arbor, MI 48109 </li>
+                    <li>Admission Rate: 16.1% </li>
+                    <li>Rank In USA: 25 </li>
+                    <li>Tuition: $67,096</li>
+                </ul>
+                <button class="info-button"><a href="https://admissions.umich.edu/" target="_blank">MORE
+                        INFO</a></button>
+            </div>
+            <div class="card">
+                <h1 class="card-title">Carnegie Mellon University</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 4721 5th Ave, Pittsburgh, PA 15213 </li>
+                    <li>Admission Rate: 11% </li>
+                    <li>Rank In USA: 14</li>
+                    <li>Tuition: $65,636</li>
+                </ul>
+                <button class="info-button"><a href="https://www.cmu.edu/admission/admission" target="_blank">MORE
+                        INFO</a></button>
+
+            </div>
+            <div class="card">
+                <h1 class="card-title">Purdue University</h1>
+                <hr class="under-info">
+                <ul class="info">
+
+                    <li>Location: Hovde Hall of Administration, West Lafayette, IN </li>
+                    <li>Admission Rate: 49.9%</li>
+                    <li>Rank In USA: 55</li>
+                    <li>Tuition: $28,724</li>
+
+                </ul>
+                <button class="info-button"><a href="https://admissions.purdue.edu/" target="_blank">MORE
+                        INFO</a></button>
+            </div>
+        </div>
+        <div class="card-container" id="last-school">
+
+            <div class="card">
+                <h1 class="card-title">Cornell University</h1>
+                <hr class="under-info">
+                <ul class="info">
+
+                    <li>Location: 124 Forest Home Dr, Ithaca, NY 14850-2719</li>
+                    <li>Admission Rate: 8.4% </li>
+                    <li>Rank In USA: 14 </li>
+                    <li>Tuition: $74,970</li>
+
+                </ul>
+
+                <button class="info-button"><a href="https://www.cornell.edu/admissions/" target="_blank">MORE
+                        INFO</a></button>
+
+
+            </div>
+        </div>
+
+    </div>
+    <!--THE END OF THE ENGINEERING SECTION-->
+    <!--THE START OF THE HELTH AND SCIENCES SECTION-->
+    <h1 class="school-tag">HEALTH AND SCIENCES</h1>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">Johns Hopkins University</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 1830 E Monument St, Baltimore, MD 21205</li>
+                <li>Admission Rate: 6.4%</li>
+                <li>Rank In USA: 9</li>
+                <li>Tuition: $64,730 </li>
+            </ul>
+            <button class="info-button"><a href="https://www.jhu.edu/admissions/" target="_blank">MORE INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">Harvard University</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 1350 Massachusetts Ave, Cambridge, MA 02138 </li>
+                <li>Admission Rate: 3.7% </li>
+                <li>Rank In USA: 3 </li>
+                <li>Tuition: $91,634</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://college.harvard.edu/admissions" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">Stanford University</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 450 Jane Stanford Way, Stanford, CA 94305 </li>
+                <li>Admission Rate: 3.61% </li>
+                <li>Rank In USA: 5 </li>
+                <li>Tuition: $67,731</li>
+            </ul>
+
+            <button class="info-button"><a href="https://www.stanford.edu/admissions-aid" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">Duke University</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 2138 Campus Drive, Durham, NC 27708</li>
+                <li>Admission Rate: 4.73% </li>
+                <li>Rank In USA: 8</li>
+                <li>Tuition: $73,740</li>
+            </ul>
+            <button class="info-button"><a href="https://admissions.duke.edu/" target="_blank">MORE INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of Pennsylvania</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 34th & Spruce Street, Philadelphia, PA 19104-6303 </li>
+                <li>Admission Rate: 4.9%</li>
+                <li>Rank In USA: 7</li>
+                <li>Tuition: $68,686 </li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://www.upenn.edu/admissions" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">Cornell University</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 124 Forest Home Dr, Ithaca, NY 14850-2719</li>
+                <li>Admission Rate: 8.4% </li>
+                <li>Rank In USA: 14 </li>
+                <li>Tuition: $74,970</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://www.cornell.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">University of California, San Diego</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 3223 Voigt Dr, San Diego, CA 92093-5002</li>
+                <li>Admission Rate: 27.2% </li>
+                <li>Rank In USA: 29</li>
+                <li>Tuition: $47,676</li>
+            </ul>
+            <button class="info-button"><a href="https://admissions.ucsd.edu/" target="_blank">MORE INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of Michigan</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 1109 Geddes Avenue, Ann Arbor, MI 48109 </li>
+                <li>Admission Rate: 16.1% </li>
+                <li>Rank In USA: 25 </li>
+                <li>Tuition: $67,096</li>
+            </ul>
+            <button class="info-button"><a href="https://admissions.umich.edu/" target="_blank">MORE INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">Northwestern University</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 633 Clark St, Evanston, IL 60208</li>
+                <li>Admission Rate: 7.7%</li>
+                <li>Rank In USA: 9</li>
+                <li>Tuition: $68,322</li>
+
+            </ul>
+            <button class="info-button"><a href="https://www.northwestern.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container" id="last-school">
+
+        <div class="card">
+            <h1 class="card-title">University of California, Los Angeles (UCLA)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 405 Hilgard Avenue, Los Angeles, CA 90095</li>
+                <li>Admission Rate: 9%</li>
+                <li>Rank In USA: 20</li>
+                <li>Tuition: $51,385</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://admission.ucla.edu/" target="_blank">MORE INFO</a></button>
+
+
+        </div>
+    </div>
+
+    </div>
+    <!--END OF HEALTH AND SCIENCES SECTION-->
+    <!--START OF ARTS SECTION-->
+    <h1 class="school-tag">ARTS</h1>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">Rhode Island School of Design (RISD)</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 20 Washington Pl, Providence, RI 02903</li>
+                <li>Admission Rate: 18.66%</li>
+                <li>Rank In USA: 732</li>
+                <li>Tuition: $63,966</li>
+            </ul>
+            <button class="info-button"><a href="https://www.risd.edu/admissions" target="_blank">MORE INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">Yale University</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 21 Sachem St, New Haven, CT 06511-8952</li>
+                <li>Admission Rate: 4.24% </li>
+                <li>Rank In USA: 10 </li>
+                <li>Tuition: $67,250</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://admissions.yale.edu/" target="_blank">MORE INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of California, Los Angeles (UCLA)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 405 Hilgard Avenue, Los Angeles, CA 90095</li>
+                <li>Admission Rate: 9%</li>
+                <li>Rank In USA: 20</li>
+                <li>Tuition: $51,385</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://admission.ucla.edu/" target="_blank">MORE INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">New York University (NYU)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 50 W 4th St, New York, NY 10012</li>
+                <li>Admission Rate: 9.2% </li>
+                <li>Rank In USA: 31</li>
+                <li>Tuition: $61,796</li>
+
+            </ul>
+            <button class="info-button"><a
+                    href="https://www.nyu.edu/admissions/undergraduate-admissions.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1"
+                    target="_blank">MORE INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">Carnegie Mellon University</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 4721 5th Ave, Pittsburgh, PA 15213 </li>
+                <li>Admission Rate: 11% </li>
+                <li>Rank In USA: 14</li>
+                <li>Tuition: $65,636</li>
+            </ul>
+            <button class="info-button"><a href="https://www.cmu.edu/admission/admission" target="_blank">MORE
+                    INFO</a></button>
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of Southern California (USC)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 818 W 34th St, Los Angeles, CA 90007</li>
+                <li>Admission Rate: 9.6% </li>
+                <li>Rank In USA: 27</li>
+                <li>Tuition: $71,764</li>
+
+            </ul>
+            <button class="info-button"><a href="https://admission.usc.edu/" target="_blank">MORE INFO</a></button>
+
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">California Institute of the Arts (CalArts)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 24700 McBean Pkwy, Valencia, CA 91355 </li>
+                <li>Admission Rate: 32.4% </li>
+                <li>Rank In USA: 3347</li>
+                <li>Tuition: $62,954</li>
+
+            </ul>
+            <button class="info-button"><a href="https://calarts.edu/admissions-aid/admissions/application-process"
+                    target="_blank">MORE INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">School of the Art Institute of Chicago</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 280 S Columbus Dr, Chicago, IL 60603</li>
+                <li>Admission Rate: 77%</li>
+                <li>Rank In USA: 480 </li>
+                <li>Tuition: $59,460</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://www.saic.edu/admissions" target="_blank">MORE INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">Pratt Institute</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 200 Willoughby Ave, Brooklyn, NY 11205</li>
+                <li>Admission Rate: 73%</li>
+                <li>Rank In USA: unranked</li>
+                <li>Tuition: $64,703</li>
+
+            </ul>
+            <button class="info-button"><a href="https://www.pratt.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container" id="last-school">
+
+        <div class="card">
+            <h1 class="card-title">University of Michigan</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 1109 Geddes Avenue, Ann Arbor, MI 48109 </li>
+                <li>Admission Rate: 16.1% </li>
+                <li>Rank In USA: 25 </li>
+                <li>Tuition: $67,096</li>
+            </ul>
+            <button class="info-button"><a href="https://admissions.umich.edu/" target="_blank">MORE INFO</a></button>
+
+
+        </div>
+    </div>
+
+    </div>
+    <!--END OF ARTS SECTION-->
+    <!--START OF BUSINESS SECTION-->
+    <h1 class="school-tag">BUSINESS</h1>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">University of Pennsylvania (Wharton)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 3733 Spruce St, Philadelphia, PA 19104</li>
+                <li>Admission Rate: 5%</li>
+                <li>Rank In USA: 7</li>
+                <li>Tuition: $87,970 </li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://undergrad.wharton.upenn.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">Massachusetts Institute of Technology (MIT)</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 77 Massachusetts Avenue, Cambridge, MA 02139, United States </li>
+                <li>Admission Rate: 4.6% </li>
+                <li>Rank In USA: 1</li>
+                <li>Tuition: $64,310</li>
+            </ul>
+            <button class="info-button"><a href="https://mitadmissions.org/apply/" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of California, Berkeley</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 370 Minor Hall, Berkeley, CA 94720 </li>
+                <li>Admission Rate: 11 - 12 % </li>
+                <li>Rank In USA: 7</li>
+                <li>Tuition: $16,278 </li>
+
+            </ul>
+            <button class="info-button"><a href="https://www.berkeley.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">University of Michigan</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 1109 Geddes Avenue, Ann Arbor, MI 48109 </li>
+                <li>Admission Rate: 16.1% </li>
+                <li>Rank In USA: 25 </li>
+                <li>Tuition: $67,096</li>
+            </ul>
+            <button class="info-button"><a href="https://admissions.umich.edu/" target="_blank">MORE INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">New York University (NYU)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 50 W 4th St, New York, NY 10012</li>
+                <li>Admission Rate: 9.2% </li>
+                <li>Rank In USA: 31</li>
+                <li>Tuition: $61,796</li>
+
+            </ul>
+            <button class="info-button"><a
+                    href="https://www.nyu.edu/admissions/undergraduate-admissions.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1"
+                    target="_blank">MORE INFO</a></button>
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of Texas at Austin</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 405 1/2 Deloss Dodds Way, Austin, TX 78712-1419</li>
+                <li>Admission Rate: 22.2%</li>
+                <li>Rank In USA: 1</li>
+                <li>Tuition: $44,908</li>
+
+            </ul>
+            <button class="info-button"><a href="https://admissions.utexas.edu/" target="_blank">MORE INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">Carnegie Mellon University</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 4721 5th Ave, Pittsburgh, PA 15213 </li>
+                <li>Admission Rate: 11% </li>
+                <li>Rank In USA: 14</li>
+                <li>Tuition: $65,636</li>
+            </ul>
+            <button class="info-button"><a href="https://www.cmu.edu/admission/admission" target="_blank">MORE
+                    INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of North Carolina at Chapel Hill</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 455 Morrison Dorm, Chapel Hill, NC 27599</li>
+                <li>Admission Rate: 16.73%</li>
+                <li>Rank In USA: 27</li>
+                <li>Tuition: $41,203</li>
+            </ul>
+
+            <button class="info-button"><a href="https://admissions.unc.edu/" target="_blank">MORE INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">Cornell University</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 124 Forest Home Dr, Ithaca, NY 14850-2719</li>
+                <li>Admission Rate: 8.4% </li>
+                <li>Rank In USA: 14 </li>
+                <li>Tuition: $74,970</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://www.cornell.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container" id="last-school">
+
+        <div class="card">
+            <h1 class="card-title">Indiana University Bloomington</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 107 S Indiana Ave, Bloomington, IN 47405</li>
+                <li>Admission Rate: 75.9%</li>
+                <li>Rank In USA: 73</li>
+                <li>Tuition: $41,891</li>
+            </ul>
+            <button class="info-button"><a href="https://bloomington.iu.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+
+
+        </div>
+    </div>
+    </div><!--START OF BUSINESS SECTION-->
+    <h1 class="school-tag">BUSINESS</h1>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">University of Pennsylvania (Wharton)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 3733 Spruce St, Philadelphia, PA 19104</li>
+                <li>Admission Rate: 5%</li>
+                <li>Rank In USA: 7</li>
+                <li>Tuition: $87,970 </li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://undergrad.wharton.upenn.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">Massachusetts Institute of Technology (MIT)</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 77 Massachusetts Avenue, Cambridge, MA 02139, United States </li>
+                <li>Admission Rate: 4.6% </li>
+                <li>Rank In USA: 1</li>
+                <li>Tuition: $64,310</li>
+            </ul>
+            <button class="info-button"><a href="https://mitadmissions.org/apply/" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of California, Berkeley</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 370 Minor Hall, Berkeley, CA 94720 </li>
+                <li>Admission Rate: 11 - 12 % </li>
+                <li>Rank In USA: 7</li>
+                <li>Tuition: $16,278 </li>
+
+            </ul>
+            <button class="info-button"><a href="https://www.berkeley.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">University of Michigan</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 1109 Geddes Avenue, Ann Arbor, MI 48109 </li>
+                <li>Admission Rate: 16.1% </li>
+                <li>Rank In USA: 25 </li>
+                <li>Tuition: $67,096</li>
+            </ul>
+            <button class="info-button"><a href="https://admissions.umich.edu/" target="_blank">MORE INFO</a></button>
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">New York University (NYU)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 50 W 4th St, New York, NY 10012</li>
+                <li>Admission Rate: 9.2% </li>
+                <li>Rank In USA: 31</li>
+                <li>Tuition: $61,796</li>
+
+            </ul>
+            <button class="info-button"><a
+                    href="https://www.nyu.edu/admissions/undergraduate-admissions.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1"
+                    target="_blank">MORE INFO</a></button>
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of Texas at Austin</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 405 1/2 Deloss Dodds Way, Austin, TX 78712-1419</li>
+                <li>Admission Rate: 22.2%</li>
+                <li>Rank In USA: 1</li>
+                <li>Tuition: $44,908</li>
+
+            </ul>
+            <button class="info-button"><a href="https://admissions.utexas.edu/" target="_blank">MORE INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">Carnegie Mellon University</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 4721 5th Ave, Pittsburgh, PA 15213 </li>
+                <li>Admission Rate: 11% </li>
+                <li>Rank In USA: 14</li>
+                <li>Tuition: $65,636</li>
+            </ul>
+            <button class="info-button"><a href="https://www.cmu.edu/admission/admission" target="_blank">MORE
+                    INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of North Carolina at Chapel Hill</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 455 Morrison Dorm, Chapel Hill, NC 27599</li>
+                <li>Admission Rate: 16.73%</li>
+                <li>Rank In USA: 27</li>
+                <li>Tuition: $41,203</li>
+            </ul>
+
+            <button class="info-button"><a href="https://admissions.unc.edu/" target="_blank">MORE INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">Cornell University</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 124 Forest Home Dr, Ithaca, NY 14850-2719</li>
+                <li>Admission Rate: 8.4% </li>
+                <li>Rank In USA: 14 </li>
+                <li>Tuition: $74,970</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://www.cornell.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container" id="last-school">
+
+        <div class="card">
+            <h1 class="card-title">Indiana University Bloomington</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 107 S Indiana Ave, Bloomington, IN 47405</li>
+                <li>Admission Rate: 75.9%</li>
+                <li>Rank In USA: 73</li>
+                <li>Tuition: $41,891</li>
+            </ul>
+            <button class="info-button"><a href="https://bloomington.iu.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+
+        </div>
+    </div>
+
+    </div>
+    <!--END OF BUSINESS SECTION-->
+    <!--END OF ARCHITECTURE SECTION-->
+    <h1 class="school-tag">SOCIAL SCIENCES</h1>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">Harvard University</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 1350 Massachusetts Avenue, Cambridge, MA 02138</li>
+                <li>Admission Rate: 3.7%</li>
+                <li>Rank In USA: 3</li>
+                <li>Tuition: $62,226</li>
+
+            </ul>
+            <button class="info-button"><a href="https://college.harvard.edu/admissions" target="_blank">MORE
+                    INFO</a></button>
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">Princeton University</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 1 Nassau Street, Princeton, NJ 08544 </li>
+                <li>Admission Rate: 4.6%</li>
+                <li>Rank In USA: 2</li>
+                <li>Tuition: $71,200</li>
+            </ul>
+            <button class="info-button"><a href="https://admission.princeton.edu/" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+        <div class="card">
+            <h1 class="card-title">Stanford University</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 450 Jane Stanford Way, Stanford, CA 94305 </li>
+                <li>Admission Rate: 3.61% </li>
+                <li>Rank In USA: 5 </li>
+                <li>Tuition: $67,731</li>
+            </ul>
+
+            <button class="info-button"><a href="https://www.stanford.edu/admissions-aid" target="_blank">MORE
+                    INFO</a></button>
+        </div>
+    </div>
+    <div class="card-container">
+
+        <div class="card">
+            <h1 class="card-title">University of California, Berkeley</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 370 Minor Hall, Berkeley, CA 94720 </li>
+                <li>Admission Rate: 11 - 12 % </li>
+                <li>Rank In USA: 7</li>
+                <li>Tuition: $16,278 </li>
+
+            </ul>
+            <button class="info-button"><a href="https://www.berkeley.edu/admissions/" target="_blank">MORE
+                    INFO</a></button>
+
+
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of California, Los Angeles (UCLA)</h1>
+            <hr class="under-info">
+            <ul class="info">
+
+                <li>Location: 405 Hilgard Avenue, Los Angeles, CA 90095</li>
+                <li>Admission Rate: 9%</li>
+                <li>Rank In USA: 20</li>
+                <li>Tuition: $51,385</li>
+
+            </ul>
+
+            <button class="info-button"><a href="https://admission.ucla.edu/" target="_blank">MORE INFO</a></button>
+
+        </div>
+        <div class="card">
+            <h1 class="card-title">University of Michigan</h1>
+            <hr class="under-info">
+            <ul class="info">
+                <li>Location: 1109 Geddes Avenue, Ann Arbor, MI 48109 </li>
+                <li>Admission Rate: 16.1% </li>
+                <li>Rank In USA: 25 </li>
+                <li>Tuition: $67,096</li>
+            </ul>
+            <button class="info-button"><a href="https://admissions.umich.edu/" target="_blank">MORE INFO</a></button>
+
+        </div>
+        <div class="card-container">
+
+            <div class="card">
+                <h1 class="card-title">Yale University</h1>
+                <hr class="under-info">
+                <ul class="info">
+
+                    <li>Location: 21 Sachem St, New Haven, CT 06511-8952</li>
+                    <li>Admission Rate: 4.24% </li>
+                    <li>Rank In USA: 10 </li>
+                    <li>Tuition: $67,250</li>
+
+                </ul>
+
+                <button class="info-button"><a href="https://admissions.yale.edu/" target="_blank">MORE
+                        INFO</a></button>
+
+
+            </div>
+            <div class="card">
+                <h1 class="card-title">Columbia University</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 535 West 116th Street, New York, NY 10027</li>
+                    <li>Admission Rate: 4%</li>
+                    <li>Rank In USA: 15</li>
+                    <li>Tuition: $70,517</li>
+                </ul>
+
+                <button class="info-button"><a href="https://www.columbia.edu/content/columbia-university-admissions"
+                        target="_blank">MORE INFO</a></button>
+            </div>
+            <div class="card">
+                <h1 class="card-title">Cornell University</h1>
+                <hr class="under-info">
+                <ul class="info">
+
+                    <li>Location: 124 Forest Home Dr, Ithaca, NY 14850-2719</li>
+                    <li>Admission Rate: 8.4% </li>
+                    <li>Rank In USA: 14 </li>
+                    <li>Tuition: $74,970</li>
+
+                </ul>
+
+                <button class="info-button"><a href="https://www.cornell.edu/admissions/" target="_blank">MORE
+                        INFO</a></button>
+            </div>
+        </div>
+        <div class="card-container" id="last-school">
+
+            <div class="card">
+                <h1 class="card-title">Duke University</h1>
+                <hr class="under-info">
+                <ul class="info">
+                    <li>Location: 2138 Campus Drive, Durham, NC 27708</li>
+                    <li>Admission Rate: 4.73% </li>
+                    <li>Rank In USA: 8</li>
+                    <li>Tuition: $73,740</li>
+                </ul>
+                <button class="info-button"><a href="https://admissions.duke.edu/" target="_blank">MORE
+                        INFO</a></button>
+
+            </div>
+        </div>
+
+    </div>
+    <!--END OF SOCIAL SCIENCES SECTION-->
+    <footer class="footer page-footer font-small ">
+        <div class="container">
+            <div class="row">
+                <span class="text-muted">&copy; MatchedMajor, 2026 | Terms Of Use | Privacy Statement</span>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+
+    <!-- Javascript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+        </script>
+    <script src="main.js"></script>
+</body>
+
+</html>
